@@ -104,7 +104,7 @@ static uint16_t sma_update(uint16_t sample)
 }
 
 /**
- * @brief  更新浸水滞回判断
+ * @brief  按进入与退出阈值更新水浸状态，电压在两者之间时保持原状态
  */
 static uint8_t hysteresis_update(uint16_t mv)
 {
