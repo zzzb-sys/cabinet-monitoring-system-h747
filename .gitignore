@@ -1,0 +1,47 @@
+# Build outputs and dependencies
+node_modules/
+build/
+build_*/
+Debug/
+Release/
+Objects/
+Listings/
+__pycache__/
+*.o
+*.obj
+*.d
+*.lst
+*.su
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.pyc
+
+# Logs and workstation settings
+*.log
+.qtcreator/
+.vscode/
+.idea/
+*.user
+*.pro.user*
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Credentials and local environment
+.env
+.env.*
+.netrc
+.npmrc
+.pypirc
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
