@@ -1132,7 +1132,7 @@ void UpdateEngine::tickProgress(qint64 deltaBytes)
 
 bool UpdateEngine::transferDataPipelined()
 {
-    /* Classic stop-and-wait ARQ: DATA -> wait ACK(seq) -> next; timeout resend same seq */
+    /* Advance the offset only after a matching OK ACK. Retry with the original sequence. */
     const int ackTimeoutMs = OtaProtocol::kDataAckTimeoutMs;
     const int retryDelayMs = OtaProtocol::kDataRetryDelayMs;
     quint32 offset = 0;
