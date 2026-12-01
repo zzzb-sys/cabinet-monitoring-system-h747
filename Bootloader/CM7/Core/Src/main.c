@@ -103,7 +103,7 @@ int main(void)
   /* Configure the system clock */
   SystemClock_Config();
 /* USER CODE BEGIN Boot_Mode_Sequence_2 */
-  /* Bootloader 不在此处唤醒 CM4；由 APP �? Boot_Mode_Sequence_2 负责 */
+  /* CM7 应用写入 CM4 的启动地址后，再启用 CM4。 */
 /* USER CODE END Boot_Mode_Sequence_2 */
 
   /* USER CODE BEGIN SysInit */
